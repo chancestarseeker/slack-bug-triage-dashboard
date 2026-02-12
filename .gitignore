@@ -1,8 +1,26 @@
 .DS_Store
+nul
+.env
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+
+# Database
+*.db
+
+# Embedded repos
+GamesDetours/
+.claude/plugins/marketplaces/
 
 
 .claude/.claude.json
-.claude/.claude.json.backup
+.claude/.claude.json.backup*
+.claude/cache/
+.claude/stats-cache.json
 .claude/.credentials.json
 .claude/history.jsonl
 .claude/settings.local.json

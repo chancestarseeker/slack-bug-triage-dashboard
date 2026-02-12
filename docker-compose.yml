@@ -1,13 +1,17 @@
 services:
   claude-code-sandbox:
     image: claude-code-sandbox:latest
-    
+
+    ports:
+      - "3001:3001"   # Backend API
+      - "5173:5173"   # Frontend dashboard
+
     volumes:
       - .:/workspace
-    
+
     environment:
       - CLAUDE_CONFIG_DIR=/workspace/.claude
-    
+
     working_dir: /workspace
     command: sleep infinity
     stdin_open: true
